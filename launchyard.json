@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Stone Plateau",
+    "slug": "stone-plateau",
+    "genre": "platformer",
+    "seed": 522803582,
+    "os_target": "macos",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "swooping_bats",
+        "name": "Swooping Bats",
+        "desc": "Flying enemies that bob through the air"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "double_jump",
+        "name": "Double Jump",
+        "desc": "Jump again in mid-air to reach high platforms"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "flag_dash",
+        "name": "Flag Dash",
+        "desc": "Reach the flag at the end of every level",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Run right, jump the pits and stomp enemies. Reach the flag to finish the level."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_crt",
+        "name": "Amber CRT",
+        "desc": "Warm amber on near black, buzzing square-wave sound",
+        "extra": {
+          "accent": "#FFB000",
+          "bg": "#1A1200",
+          "danger": "#FF5A36",
+          "root": "110.0",
+          "scale": "0, 3, 5, 7, 10",
+          "tempo": "112",
+          "text": "#FFE8B0",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 2,
+      "height": 12,
+      "hue_shift": -13,
+      "targets": 7,
+      "tick_ms": 95,
+      "tone_shift": -1,
+      "turn_limit": 923,
+      "width": 32
+    },
+    "description": "Stone Plateau is a platformer with Double Jump movement, Swooping Bats as hazards and Flag Dash rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "da0fbc71dfa6ac3f032eab355dc3037222ebef2adfc4e3460fce708c4f7d49d7",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "stone_plateau/__init__.py",
+    "stone_plateau/__main__.py",
+    "stone_plateau/base.py",
+    "stone_plateau/game.py",
+    "stone_plateau/audio.py",
+    "stone_plateau/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
